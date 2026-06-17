@@ -1,0 +1,18 @@
+/*<meta />*/
+
+/* MadCap-Branding applanguage:Templates/Projects/Online/Knowledge Base/ */
+
+:root
+{
+	--Dark: #45494C;
+	--Darkest: #000000;
+	--Medium: #A4AAAE;
+	--HeroImage: url('../Images/Hero-Image.png');
+	--FontFamily: Arial, Avenir, Myriad;
+	--LogoImage: url('../Images/Logo.png');
+	--Primary: #a52a2a;
+	--Secondary: #1e90ff;
+	--Light: #DADEE1;
+	--Lightest: #FFFFFF;
+}
+
